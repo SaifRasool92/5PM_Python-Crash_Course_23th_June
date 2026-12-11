@@ -37,7 +37,7 @@
         </a>
       </td>
       <td>
-        <a href="https://github.com/Meharzain2010">
+        <a href="https://github.com/Meharzain1020">
           <img src="https://avatars.githubusercontent.com/u/194600882?s=400" width="100" alt="Zia Ur Rehman"/><br>
           <sub><b>Zia Ur Rehman</b></sub>
         </a>
